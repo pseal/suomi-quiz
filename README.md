@@ -1,6 +1,8 @@
-# Suomi_Quiz
+# Suomi_Quiz 🇫🇮
 
-A clean, responsive, and bilingual (Finnish/English) web-based quiz application built from scratch. This project is designed to gamify language learning by guiding users through progressive difficulty tiers with real-time feedback and state management.
+A clean, responsive, and bilingual (Finnish/English) web-based trivia application built from scratch. This project tests users on their general knowledge of Finland—covering nature, food, culture, history, and sports—through progressive difficulty tiers.
+
+**Live Demo:** [https://suomi-quiz.vercel.app/](https://suomi-quiz.vercel.app/)
 
 # Features
 
